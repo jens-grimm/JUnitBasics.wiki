@@ -1,0 +1,3 @@
+Welcome to the JUnitBasics wiki!
+
+Ich überlege gerade wie ich den "Target" Ordner wieder entferne ...
